@@ -1,0 +1,380 @@
+body{
+    margin: 0px;
+    font-family: sans-serif;
+}
+.navbar {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #0056ff !important;
+}
+.nav-link.active {
+  color: #0056ff !important;
+}
+.navbar .btn {
+  border-radius: 25px;
+  background-color: #0056ff;
+  border: none;
+}
+
+.navbar .btn:hover {
+  background-color: #0043d0;
+}
+
+/* Adjust for smaller screens */
+@media (max-width: 992px) {
+  .navbar-nav {
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .navbar .btn {
+    width: 100%;
+  }
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  max-width: 550px;
+}
+
+@media (max-width: 768px) {
+  .workplace {
+    font-size: 1.8rem !important;
+    text-align: center;
+  }
+
+  .connection {
+    font-size: 1rem !important;
+    text-align: center;
+  }
+}
+
+.connection{
+    font-size: 1.3rem;
+}
+.explore{
+    color: white;
+    background-color: #0b5cff;
+    border: 1px solid #0b5cff;
+    border-radius: 20px;
+    padding: 7px 23px;
+}
+.explore:hover{
+    color: white;
+    background-color: #0b2cff;
+}
+.sales{
+    color: #0b5cff;
+}
+.forrester {
+  background-color: #00053d;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.forrester img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .forrester {
+    text-align: center;
+  }
+  .forrester h1 {
+    font-size: 1.6rem !important;
+  }
+  .forrester .btn {
+    margin-top: 1rem;
+  }
+}
+
+
+/* ===== COMPLETE TOGGLE WRAPPER (FINAL) ===== */
+/* --- Toggle Section --- */
+.toggle-wrap {
+  max-width: 800px;
+  margin: 60px auto;
+  text-align: center;
+  font-family: "Inter", system-ui, Arial;
+  padding: 0 1rem;
+}
+
+/* Hide radio inputs */
+input[type="radio"] {
+  display: none;
+}
+
+/* Toggle container */
+.toggle-container {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(11, 92, 255, 0.08);
+  border: 2px solid #0b5cff;
+  border-radius: 50px;
+  overflow: hidden;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Labels */
+.toggle-container label {
+  flex: 1;
+  text-align: center;
+  font-weight: 600;
+  padding: 12px 20px;
+  color: #0b5cff;
+  cursor: pointer;
+  z-index: 2;
+  transition: color 0.3s ease;
+}
+
+/* Slider */
+.slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, #0b5cff, #3a7bff);
+  border-radius: 50px;
+  transition: left 0.3s ease-in-out;
+  z-index: 1;
+}
+
+#business:checked ~ .toggle-container .slider {
+  left: 50%;
+}
+
+/* Active label */
+#workplace:checked ~ .toggle-container label[for="workplace"],
+#business:checked ~ .toggle-container label[for="business"] {
+  color: #fff;
+}
+
+/* --- Content --- */
+.content > div {
+  display: none;
+}
+#workplace:checked ~ .content .workplace {
+  display: block;
+}
+#business:checked ~ .content .business {
+  display: block;
+}
+
+/* --- Icons --- */
+.icon {
+  background: #f5f8ff;
+  border-radius: 20px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  width: 100%;
+  padding: 10px;
+}
+
+.icon:hover {
+  background: #e2ecff;
+  transform: translateY(-4px);
+}
+
+.icon i {
+  font-size: 2rem;
+  color: #0b5cff;
+  margin-bottom: 8px;
+}
+
+.icon-text {
+  font-weight: 600;
+  color: #00053d;
+  font-size: 1rem;
+}
+
+/* --- Responsive Tweaks --- */
+
+/* Medium screens (tablet) */
+@media (max-width: 992px) {
+  .icon {
+    padding: 8px;
+  }
+
+  .icon i {
+    font-size: 1.6rem;
+  }
+
+  .icon-text {
+    font-size: 0.9rem;
+  }
+
+  .row.g-4 {
+    row-gap: 1.2rem !important;
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 576px) {
+  .toggle-wrap {
+    margin: 40px auto;
+  }
+
+  .toggle-container {
+    max-width: 100%;
+  }
+
+  .icon {
+    border-radius: 15px;
+    padding: 6px;
+  }
+
+  .icon i {
+    font-size: 1.4rem;
+  }
+
+  .icon-text {
+    font-size: 0.85rem;
+  }
+
+  .row.g-4 {
+    row-gap: 1rem !important;
+  }
+}
+
+/* ===== Carousel Section ===== */
+#carouselExampleCaptions {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  background: #fff;
+}
+
+/* Adjust image size and scaling */
+.carousel-item img {
+  object-fit: cover;
+  width: 100%;
+  height: 420px;
+}
+
+@media (max-width: 992px) {
+  .carousel-item img {
+    height: 320px;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-item img {
+    height: 250px;
+  }
+}
+
+/* Caption text styling */
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  backdrop-filter: blur(5px);
+}
+
+.carousel-caption h5 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.carousel-caption p {
+  font-size: 1rem;
+  color: #f1f1f1;
+  margin-top: 0.5rem;
+}
+
+/* Carousel Controls */
+.carousel-control-prev i,
+.carousel-control-next i {
+  color: #0b5cff;
+  font-size: 2rem;
+  transition: all 0.3s ease;
+  background: #ffffff;
+  border-radius: 50%;
+  padding: 0.6rem;
+  box-shadow: 0 4px 12px rgba(11, 92, 255, 0.2);
+}
+
+.carousel-control-prev i:hover,
+.carousel-control-next i:hover {
+  background: #0b5cff;
+  color: white;
+  transform: scale(1.1);
+}
+
+/* Indicator buttons */
+.carousel-indicators [data-bs-target] {
+  background-color: #0b5cff;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  opacity: 0.6;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+  transform: scale(1.3);
+}
+
+.footer {
+  background-color: #00031f;
+  color: #fff;
+}
+
+.footer-link {
+  color: #d1def2;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #0b5cff;
+}
+
+.footer-icon i {
+  font-size: 1.2rem;
+  color: #d1def2;
+  transition: color 0.3s ease;
+}
+
+.footer-icon i:hover {
+  color: #0b5cff;
+}
+
+@media (max-width: 768px) {
+  .footer h5 {
+    font-size: 1.1rem;
+  }
+  .footer-link {
+    font-size: 0.9rem;
+  }
+  .footer-icon i {
+    font-size: 1rem;
+  }
+}
